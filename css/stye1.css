@@ -1,0 +1,48 @@
+body{
+   height: 100vh;
+   margin: 0;
+   padding: 0;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-family: Arial, Helvetica, sans-serif;
+   background-color: #f9f9f9;
+   background-image: url(../ChatGPT\ Image\ 11\ de\ jul.\ de\ 2025\,\ 16_31_13.png);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+}
+
+.container{
+justify-content: center;
+/* texte-aling: centraliza o texto dentro cda caixa */
+text-align: center;
+/* max-whid: largura maxima, seerve para limitar elementos em telas grandes */
+max-width: 600px;
+padding: 50px 50px;
+background-color: transparent;
+border-radius: 10px;
+box-shadow: 10px 10px 30px blue;
+color: white;
+  
+}
+h2{
+    font-size: 15px;
+}
+a{
+    border-radius: 20px;
+    text-decoration: none;
+    display: inline-block;
+    color: cornsilk;
+    background-color: transparent;
+    padding: 20px 30px;
+    border : 1px solid white;
+
+    
+}
+a:hover{
+    transition: 0.8s;
+    transform: scale(1.03);
+    cursor: pointer;
+    box-shadow : 10px 10px 30px blue;
+}

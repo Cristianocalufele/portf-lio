@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tela_cadastro</title>
+    <link rel="stylesheet" href="css/style5.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Cadastro</h1>
+        <form id="form-cadastro" action="#">
+            <div class="mll">
+                <input id="nome" type="text" placeholder="Name:" required>
+                <input id="email" type="email" placeholder="Email:" required>
+                <input id="senha" type="password" placeholder="password:" required>
+                <input id="confirm-senha" type="password" placeholder="confirm password:" required>
+            </div>
+
+            <div id="data" class="data">
+                <label for="data">Data de nascimento</label>
+            <input type="date" placeholder="Data" required>
+            </div>
+
+            <div class="sexo">
+                <label for="sexo">Masculino</label>
+                <input type="radio" name="sexo" id="sexo" required>
+                <label for="sexo">Femenino</label>
+                <input type="radio" name="sexo" id="sexo" required>
+            </div>
+            
+            <div class="pais">
+                 <label for="pais">Selecione seu pais</label>
+
+            <select name="pais" id="pais" required>
+                <option value="ao">Angola</option>
+                <option value="br">Brasil</option>
+                <option value="pt">Portugal</option>
+            </select>
+            </div>
+           
+            <div class="termos">
+                <a href="#">Termos</a>
+                <label for="ntf">aceito os termos.</label>
+                <input type="checkbox" name="sim" id="ntf" required>
+            </div>
+
+            <div class="btn">
+                <button id="cadastrar" type="submit">Cadastrar</button>
+                <button id="cancelar" type="reset">Cancelar</button>
+            </div>
+
+        </form>
+    </div>
+    <script src="js/main5.js"></script>
+</body>
+
+</html>

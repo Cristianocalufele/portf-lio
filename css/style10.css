@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; */
+}
+body{
+      background-image: url(../img/fundopreto2.png);
+}
+.perfil-usuario{
+    /* background-color: #f9f9f9; */
+    background-image: url(../../../../Downloads/aprendicommeuserros.png);
+    /* background-position: center; */
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 30px;
+    padding: 30px;
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.6);
+}
+.perfil{
+    display: flex;
+    padding: 10px;
+}
+.dados-usuario{
+    display: flex;
+    flex-direction: column;
+    margin-left: 3%;
+    gap: 20px;
+    font-size: 20px;
+     color: rgb(255, 255, 255);
+     margin-top: 40px;
+}
+h4{
+    color: rgb(255, 196, 0);
+}
+.perfil img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid black;
+}
+.dados-usuario a{
+    text-decoration: underline;
+    transition: 0.05s;
+    color: rgb(4, 0, 255);
+    display: inline;
+    transition: 0.3s;
+}
+.dados-usuario a:hover{
+    transform: scale(1.03);
+    color: rgb(255, 255, 255);
+}
+#ome, #email, #id{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+#pid,#pnome,#pemail{
+    font-size: 20px;
+    color: white;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+h3{
+    color: white;
+    font-size: 30px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+.compartilhar{
+    margin-top: 30px;
+    margin-right: 20px;
+}
+.compartilhar input{
+    margin-top: 20px;
+    margin-left: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid rgb(255, 251, 6);
+    outline: none;
+    cursor: pointer;
+}
+input::placeholder{
+    color: black;
+    font-size: 15px;
+
+}
+button{
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+    border: 1px solid rgb(255, 238, 0);
+    transition: 0.3s;
+}
+button:hover{
+    transform: translateY(1.03);
+    background: black;
+    color: rgb(255, 208, 0);
+    cursor: pointer;
+}
+h5{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+p{
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+}
+.container2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    gap: 50px;
+}
+.usuario{
+    display: flex;
+}
+.publi{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+.usuario img{
+ border-radius: 10px 30px 13px;
+ height: 70px;
+ width: 70x;
+ border: 2px solid rgb(255, 238, 0);
+}
+.conteudo img{
+    border-radius: 20px;
+    height: 300px;
+    width: 200px;
+}
+#publicacoes{
+    color:white;
+    font-size: 40px;
+    margin-left: 50px;
+    margin-top: 40px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+.sessao-publi{
+ display: flex;
+ flex-direction: column;
+}
+
+
+
+
